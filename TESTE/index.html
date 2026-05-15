@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EcoGame Escolar - Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+      <div class="logo">
+        <div class="logo-icon">🌱</div>
+        <div>
+          <h2>EcoGame</h2>
+          <span>ESCOLAR</span>
+        </div>
+      </div>
+
+      <nav class="menu">
+        <a class="active" href="#">
+          <i data-feather="home"></i>
+          <span>Início</span>
+        </a>
+
+        <a href="#">
+          <i data-feather="target"></i>
+          <span>Missões</span>
+        </a>
+
+        <a href="#">
+          <i data-feather="help-circle"></i>
+          <span>Quiz</span>
+        </a>
+
+        <a href="#">
+          <i data-feather="award"></i>
+          <span>Ranking</span>
+        </a>
+
+        <a href="#">
+          <i data-feather="activity"></i>
+          <span>Minha Atividade</span>
+        </a>
+
+        <a href="#">
+          <i data-feather="cpu"></i>
+          <span>Minijogos</span>
+        </a>
+
+        <a href="#">
+          <i data-feather="user"></i>
+          <span>Perfil</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-card">
+        <div class="plant">🌱</div>
+        <h3>Pequenas ações, grandes mudanças!</h3>
+        <p>Continue participando e faça a diferença na escola e no planeta.</p>
+      </div>
+
+    </aside>
+
+
+    <!-- MAIN -->
+    <main class="main">
+
+      <!-- HEADER -->
+      <header class="header">
+
+        <div>
+          <button class="menu-toggle" id="menuToggle">
+            ☰
+          </button>
+
+          <h1>Olá, João! 🌿</h1>
+          <p>Vamos continuar transformando o mundo juntos?</p>
+        </div>
+
+        <div class="header-actions">
+
+          <div class="notification">
+            <i data-feather="bell"></i>
+            <span>2</span>
+          </div>
+
+          <div class="profile-mini">
+            <img src="https://i.pravatar.cc/150?img=12" alt="avatar">
+
+            <div>
+              <h4>João Silva</h4>
+              <span>Eco Guardião</span>
+            </div>
+          </div>
+
+        </div>
+      </header>
+
+
+      <!-- STATS -->
+      <section class="stats-grid">
+
+        <div class="stat-card">
+          <div class="stat-icon green">🌿</div>
+          <div>
+            <h3>2.560</h3>
+            <p>Pontos Totais</p>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon blue">🎯</div>
+          <div>
+            <h3>18</h3>
+            <p>Missões Concluídas</p>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon orange">🔥</div>
+          <div>
+            <h3>5 dias</h3>
+            <p>Sequência Atual</p>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon purple">🏆</div>
+          <div>
+            <h3>28º</h3>
+            <p>Posição no Ranking</p>
+          </div>
+        </div>
+
+      </section>
+
+
+      <!-- MISSÕES -->
+      <section class="missions-section">
+
+        <div class="section-title">
+          <h2>Missões em destaque 🌱</h2>
+          <a href="#">Ver todas</a>
+        </div>
+
+
+        <div class="missions-grid">
+
+          <div class="mission-card">
+            <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?q=80&w=1200&auto=format&fit=crop" alt="missão">
+
+            <div class="mission-content">
+              <span class="tag">Em andamento</span>
+
+              <h3>Coleta Seletiva</h3>
+
+              <p>
+                Organize a coleta seletiva em sua escola e conscientize seus colegas.
+              </p>
+
+              <div class="mission-footer">
+                <span>+150 pontos</span>
+                <button>Continuar</button>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="mission-card">
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200&auto=format&fit=crop" alt="missão">
+
+            <div class="mission-content">
+              <span class="tag yellow">Nova Missão</span>
+
+              <h3>Desperdício Zero</h3>
+
+              <p>
+                Identifique soluções para reduzir desperdício de água na escola.
+              </p>
+
+              <div class="mission-footer">
+                <span>+120 pontos</span>
+                <button>Participar</button>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="mission-card">
+            <img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?q=80&w=1200&auto=format&fit=crop" alt="missão">
+
+            <div class="mission-content">
+              <span class="tag green-tag">Disponível</span>
+
+              <h3>Jardim Sustentável</h3>
+
+              <p>
+                Crie um jardim com materiais recicláveis e plantas naturais.
+              </p>
+
+              <div class="mission-footer">
+                <span>+120 pontos</span>
+                <button>Participar</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+
+      <!-- ATIVIDADES -->
+      <section class="activity-section">
+
+        <div class="section-title">
+          <h2>Atividade recente</h2>
+          <a href="#">Ver tudo</a>
+        </div>
+
+        <div class="activity-list">
+
+          <div class="activity-item">
+            <div class="activity-left">
+              <div class="activity-icon green">📸</div>
+
+              <div>
+                <h4>Você enviou uma evidência</h4>
+                <p>Aguardando validação da IA</p>
+              </div>
+            </div>
+
+            <span>Hoje, 10:30</span>
+          </div>
+
+
+          <div class="activity-item">
+            <div class="activity-left">
+              <div class="activity-icon orange">🏆</div>
+
+              <div>
+                <h4>Missão concluída</h4>
+                <p>+150 pontos adicionados</p>
+              </div>
+            </div>
+
+            <span>Ontem, 15:40</span>
+          </div>
+
+
+          <div class="activity-item">
+            <div class="activity-left">
+              <div class="activity-icon blue">📘</div>
+
+              <div>
+                <h4>Quiz respondido</h4>
+                <p>Você acertou 8/10 perguntas</p>
+              </div>
+            </div>
+
+            <span>Ontem, 11:20</span>
+          </div>
+
+        </div>
+
+      </section>
+
+    </main>
+
+
+    <!-- RIGHT SIDE -->
+    <aside class="rightbar">
+
+      <div class="level-card">
+        <h3>Nível 7</h3>
+        <p>Eco Guardião</p>
+
+        <div class="progress">
+          <div class="progress-fill"></div>
+        </div>
+
+        <span>1.250 / 2.000 XP</span>
+      </div>
+
+
+      <div class="ranking-card">
+        <div class="card-header">
+          <h3>Ranking</h3>
+          <a href="#">Ver mais</a>
+        </div>
+
+        <div class="ranking-item">
+          <div class="user">
+            <img src="https://i.pravatar.cc/100?img=32" alt="">
+            <span>Maria Eduarda</span>
+          </div>
+
+          <strong>4.320</strong>
+        </div>
+
+
+        <div class="ranking-item">
+          <div class="user">
+            <img src="https://i.pravatar.cc/100?img=15" alt="">
+            <span>Lucas Martins</span>
+          </div>
+
+          <strong>3.890</strong>
+        </div>
+
+
+        <div class="ranking-item">
+          <div class="user">
+            <img src="https://i.pravatar.cc/100?img=25" alt="">
+            <span>Ana Beatriz</span>
+          </div>
+
+          <strong>3.450</strong>
+        </div>
+
+      </div>
+
+
+      <div class="tips-card">
+        <h3>🌎 Sabia?</h3>
+
+        <p>
+          Uma escola que recicla 1 tonelada de papel pode salvar até 20 árvores.
+        </p>
+
+        <button>Ver mais dicas</button>
+      </div>
+
+    </aside>
+
+  </div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
